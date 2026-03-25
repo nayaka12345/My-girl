@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== SECTION 1: OPENING ===================== -->
+  <section id="section-1" class="section opening-section">
+    <div class="hearts-bg" id="hearts-bg"></div>
+    <div class="opening-content">
+      <p class="opening-sub float-anim">✨ For someone special ✨</p>
+      <h1 class="opening-title float-anim delay-1">My??</h1>
+      <p class="opening-desc float-anim delay-2">A little space I made for you.🌹</p>
+      <button class="scroll-btn float-anim delay-3" onclick="scrollToSection('section-2')">
+        <span>MY World</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </button>
+    </div>
+    <img src="aniskedua.png" alt="Anis" class="corner-photo-right" onerror="this.src='aniskedua.jpg'; this.onerror=function(){this.style.display='none'};" />
+    <img src="anisawal.png" alt="Anis" class="corner-photo" onerror="this.style.display='none'" />
+    <div class="scroll-hint">scroll kebawah ↓</div>
+  </section>
+
+  <!-- ===================== SECTION 2: PROFILE ===================== -->
+  <section id="section-2" class="section profile-section">
+    <div class="section-bg-deco"></div>
+    <div class="profile-container">
+      <div class="profile-photo-wrapper">
+        <div class="profile-photo-ring"></div>
+        <div class="profile-photo">
+          <img src="anis1.jpeg" alt="My Love" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo')" />
+          <div class="photo-placeholder">💖</div>
+        </div>
+        <div class="profile-badge">💕</div>
+      </div>
+      <div class="profile-info">
+        <p class="profile-label">Nama Lengkap</p>
+        <h2 class="profile-name">Anis Shobrina</h2>
+        <div class="profile-divider"></div>
+        <div class="profile-stats">
+          <div class="stat-card">
+            <span class="stat-icon">🎂</span>
+            <span class="stat-label">Umur</span>
+            <span class="stat-value" id="age-display">18 tahun</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">📅</span>
+            <span class="stat-label">Tanggal Lahir</span>
+            <span class="stat-value">05/12/2007</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">⭐</span>
+            <span class="stat-label">Zodiak</span>
+            <span class="stat-value">sagitarius</span>
+          </div>
+        </div>
+        <p class="profile-quote">"nayaka ganteng"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3: GALLERY ===================== -->
+  <section id="section-3" class="section gallery-section">
+    <div class="section-header">
+      <p class="section-eyebrow">Momentt</p>
+      <h2 class="section-title">My Galery📸</h2>
+      <p class="section-subtitle"></p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall" style="--delay:0s">
+        <img src="foto1.jpeg" alt="Momen 1" onerror="this.style.display='none'" />
+        <div class="gallery-placeholder">🌸</div>
+        <div class="gallery-overlay"><span></span></div>
+      </div>
+      <div class="gallery-item" style="--delay:0.1s">
+        <img src="foto2.jpeg" alt="Momen 2" onerror="this.style.display='none'" />
+        <div class="gallery-placeholder">🌹</div>
+        <div class="gallery-overlay"><span></span></div>
+      </div>
+      <div class="gallery-item" style="--delay:0.2s">
+        <img src="foto3.jpeg" alt="Momen 3" onerror="this.style.display='none'" />
+        <div class="gallery-placeholder">💫</div>
+        <div class="gallery-overlay"><span></span></div>
+      </div>
+      <div class="gallery-item wide" style="--delay:0.3s">
+        <img src="foto4.jpeg" alt="Momen 4" onerror="this.style.display='none'" />
+        <div class="gallery-placeholder">🌺</div>
+        <div class="gallery-overlay"><span></span></div>
+      </div>
+      <div class="gallery-item" style="--delay:0.4s">
+        <img src="foto5.jpeg" alt="Momen 5" onerror="this.style.display='none'" />
+        <div class="gallery-placeholder">💕</div>
+        <div class="gallery-overlay"><span></span></div>
+      </div>
+      <div class="gallery-item" style="--delay:0.5s">
+        <img src="foto6.jpeg" alt="Momen 6" onerror="this.style.display='none'" />
+        <div class="gallery-placeholder">🌷</div>
+        <div class="gallery-overlay"><span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 4: MUSIC ===================== -->
+  <section id="section-4" class="section music-section">
+    <div class="music-container">
+      <div class="vinyl-wrapper">
+        <div class="vinyl-disc">
+          <div class="vinyl-label"></div>
+        </div>
+        <div class="music-notes">🎵</div>
+      </div>
+      <div class="song-info">
+        <p class="song-eyebrow">Now Playing</p>
+        <h2 class="song-title" id="song-title">My Favorite Song</h2>
+        <p class="song-artist" id="song-artist"></p>
+        <div class="music-waves">
+          <div class="wave"></div>
+          <div class="wave"></div>
+          <div class="wave"></div>
+          <div class="wave"></div>
+          <div class="wave"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5: BOYFRIEND ===================== -->
+  <section id="section-5" class="section boyfriend-section">
+    <div class="bf-bg-deco"></div>
+    <div class="section-header">
+      <p class="section-eyebrow"></p>
+      <h2 class="section-title"></h2>
+    </div>
+    <div class="bf-container">
+      <div class="bf-card">
+        <div class="bf-photo-wrapper">
+          <div class="bf-photo">
+            <img src="foto-aku.jpeg" alt="Boyfriend" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo')" />
+            <div class="photo-placeholder"></div>
+          </div>
+        </div>
+        <div class="bf-info">
+          <h3 class="bf-name">Nayaka Cabuyutt</h3>
+          <p class="bf-role">Orang nya kesayangan siapa aja yang sayang 💙</p>
+          <div class="bf-message">
+            <p>
+              Paling ganteng di kamar mandi
+            </p>
+            <p>
+              LOPYU Sekebonn🌹
+            </p>
+          </div>
+          <div class="bf-love-counter">
+            <span class="love-icon">❤️</span>
+            <div>
+              <p class="love-label"></p>
+              <p class="love-value" id="love-counter">Menghitung...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="page-footer">
+      <p>Made with 💕 just for you</p>
+      <p class="footer-year">© 2025</p>
+    </footer>
+  </section>
+
+  <audio id="bg-music" autoplay loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
